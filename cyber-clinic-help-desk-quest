@@ -1,0 +1,42 @@
+# Cyber Clinic: Help Desk Quest
+
+## Project Overview
+
+Cyber Clinic: Help Desk Quest is a beginner Java console game where the player acts as a Junior Healthcare IT Support Analyst and solves help desk tickets.
+
+The game presents healthcare IT support scenarios involving slow computer performance, network issues, Windows security/update warnings, application failure, and file-access support.
+
+## Skills Demonstrated
+
+- Java programming basics
+- Classes and objects
+- Arrays
+- Loops
+- Conditional logic
+- User input with Scanner
+- Help desk decision-making
+- Escalation logic
+- Healthcare IT support scenarios
+- Technical documentation thinking
+
+## How the Game Works
+
+The player reviews five support tickets and chooses the best troubleshooting action for each one. The program checks the answer, gives feedback, tracks resolved tickets, counts escalation-related scenarios, and prints a final IT support report.
+
+## Ticket Scenarios
+
+1. Slow computer performance
+2. Wi-Fi connected but no internet
+3. Windows security/update warning
+4. Patient chart application not opening
+5. Missing report file in a shared folder
+
+## Career Relevance
+
+This project supports entry-level IT Support, Application Support, QA Testing, Healthcare IT, and Software Engineering internship preparation by showing basic programming logic, ticket triage, troubleshooting decisions, and user-support thinking.
+
+## Sample Output
+
+A screenshot of the game output is included in this repository as:
+
+`CyberClinic-Game-Output.png`
